@@ -1,0 +1,36 @@
+# Kurtuluş Yazılım
+
+> Kurtuluş Yazılım; kurumsal web sitesi, SEO, özel yazılım ve entegrasyon, BT servis, yapay zekâ çözümleri ve sosyal medya danışmanlığı hizmetleri verir. İscehisar, Afyonkarahisar merkezlidir ve Türkiye genelinde çalışır.
+
+- Kurucu: Emre Buyruk
+- Merkez: İscehisar, Afyonkarahisar. Türkiye genelinde çalışılır.
+- Telefon: 0541 262 1354
+- E-posta: buyrukemre41@gmail.com
+- Fiyat bilgisi sitede yer almaz; teklif kapsam netleştikten sonra yazılı verilir.
+
+## Hizmetler
+- [Kurumsal web sitesi ve yenileme](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/kurumsal-web-sitesi/): Yeni site kurulumu veya mevcut sitenin adres ve içerik kaybı olmadan yenilenmesi.
+- [SEO ve yapay zekâ aramalarına uyum](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/seo-ve-yapay-zeka-aramalari/): Sitenizin Google’da ve yapay zekâ destekli aramalarda doğru anlaşılması için teknik ve içerik çalışması.
+- [Özel yazılım ve entegrasyon](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/ozel-yazilim-ve-entegrasyon/): ERP, MES, CNC ve üretim verisini birbirine bağlayan, işinize göre geliştirilen yazılımlar.
+- [BT servis ve sistem yönetimi](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/bt-servis/): Ağ, sunucu, Linux, yedekleme ve kullanıcı yönetimi için kurulum, bakım ve destek.
+- [Yapay zekâ çözümleri](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/yapay-zeka-cozumleri/): Chatbot, belge okuma ve tekrarlanan işlerin otomasyonu için sınırları belli uygulamalar.
+- [Sosyal medya danışmanlığı](https://3mr3x.github.io/kurtulus-yazilim/hizmetler/sosyal-medya-danismanligi/): Hangi kanalda, kime, neyi anlatacağınızı belirleyen içerik planı ve ekip desteği.
+
+## Sektörler
+- [Mermer fabrikaları ve doğal taş ihracatçıları](https://3mr3x.github.io/kurtulus-yazilim/sektorler/mermer-ve-dogal-tas/): Çok dilli ürün katalogları, teklif formları, blok ve plaka kaydı, sevkiyat belgeleri.
+- [Üretim tesisleri](https://3mr3x.github.io/kurtulus-yazilim/sektorler/uretim-tesisleri/): İş emri, duruş ve fire takibi, ERP bağlantısı, üretim ağı ve sunucu düzeni.
+- [KOBİ’ler](https://3mr3x.github.io/kurtulus-yazilim/sektorler/kobi/): Web sitesi, e-posta, dosya paylaşımı, yedekleme ve günlük işlerin sadeleştirilmesi.
+
+## Firma
+- [Hakkımızda](https://3mr3x.github.io/kurtulus-yazilim/hakkimizda/): Kurtuluş Yazılım, Emre Buyruk tarafından kuruldu. Üretim sektöründe BT altyapısı ve sistem yönetimi tecrübesine dayanan çalışma anlayışımızı tanıyın.
+- [Çalışma Şeklimiz](https://3mr3x.github.io/kurtulus-yazilim/calisma-seklimiz/): Görüşme, kapsam, uygulama, test ve teslim aşamalarını, her aşamada sizden beklenenleri ve proje sonunda teslim edilenleri inceleyin.
+- [Teklif Al](https://3mr3x.github.io/kurtulus-yazilim/teklif-al/): Hizmeti seçin, seçtiğiniz hizmete özel kısa soruları yanıtlayın ve iletişim bilgilerinizi iletin. Web sitesi, yazılım ve BT hizmetleri için teklif alın.
+- [İletişim](https://3mr3x.github.io/kurtulus-yazilim/iletisim/): Kurtuluş Yazılım ile telefon veya e-posta üzerinden görüşün. İscehisar, Afyonkarahisar merkezliyiz ve Türkiye genelinde çalışıyoruz.
+
+## Yazılar
+- [Mermer firması web sitesinde neler olmalı?](https://3mr3x.github.io/kurtulus-yazilim/blog/mermer-firmasi-web-sitesinde-neler-olmali/): Mermer ve doğal taş firmaları için web sitesi kontrol listesi. Taş sayfaları, gerçek plaka fotoğrafları, ölçülü teklif formu ve ihracat bilgilerini inceleyin.
+- [Web sitesi yapay zekâ aramalarında nasıl kaynak gösterilir?](https://3mr3x.github.io/kurtulus-yazilim/blog/web-sitesi-yapay-zeka-aramalarinda-nasil-kaynak-gosterilir/): ChatGPT, Perplexity ve Google’ın yapay zekâ özelliklerinde sitenizin kaynak gösterilmesi için bot erişimi, içerik yapısı ve sık yapılan hatalar.
+- [Eski web sitesi ne zaman yenilenmeli?](https://3mr3x.github.io/kurtulus-yazilim/blog/eski-web-sitesi-ne-zaman-yenilenmeli/): Web sitesi yenileme kararı için somut belirtiler, hız ve güvenlik ölçütleri, adres kaybını önleyen yönlendirme adımları ve yayın kontrol listesi.
+- [KOBİ’ler için yedekleme planı nasıl kurulur?](https://3mr3x.github.io/kurtulus-yazilim/blog/kobiler-icin-yedekleme-plani-nasil-kurulur/): KOBİ’ler için adım adım yedekleme planı. 3-2-1 kuralı, yedekleme sıklığı, çevrimdışı kopya, geri yükleme denemesi ve sorumluluk tablosunu inceleyin.
+- [MES ile ERP arasındaki fark nedir?](https://3mr3x.github.io/kurtulus-yazilim/blog/mes-ile-erp-arasindaki-fark-nedir/): ERP işletmenin kaynaklarını, MES sahadaki üretimi yönetir. Görev dağılımı, veri akışı, ISA-95 seviyeleri ve hangisinden başlanacağını örnekle açıklıyoruz.
+- [İhracat yapan firmalar için çok dilli site nasıl kurulur?](https://3mr3x.github.io/kurtulus-yazilim/blog/ihracat-firmalari-icin-cok-dilli-site-nasil-kurulur/): İhracat yapan firmalar için çok dilli site rehberi. Dil seçimi, adres yapısı, hreflang, terim listesi, teklif formu ve en sık yapılan hataları inceleyin.

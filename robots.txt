@@ -1,0 +1,12 @@
+# DEMO: sayfalar noindex etiketi taşır. Botların etiketi görebilmesi için tarama kapatılmadı.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: *
+Allow: /
+Disallow: /kurtulus-yazilim/api/
+
+Sitemap: https://3mr3x.github.io/kurtulus-yazilim/sitemap.xml
