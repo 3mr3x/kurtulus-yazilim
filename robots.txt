@@ -1,4 +1,3 @@
-# DEMO: sayfalar noindex etiketi taşır. Botların etiketi görebilmesi için tarama kapatılmadı.
 User-agent: Googlebot
 User-agent: Bingbot
 User-agent: OAI-SearchBot
