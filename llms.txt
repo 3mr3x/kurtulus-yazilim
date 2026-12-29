@@ -4,7 +4,6 @@
 
 - Kurucu: Emre Buyruk
 - Merkez: İscehisar, Afyonkarahisar. Türkiye genelinde çalışılır.
-- Telefon: 0541 262 1354
 - E-posta: buyrukemre41@gmail.com
 - Fiyat bilgisi sitede yer almaz; teklif kapsam netleştikten sonra yazılı verilir.
 
@@ -24,8 +23,8 @@
 ## Firma
 - [Hakkımızda](https://3mr3x.github.io/kurtulus-yazilim/hakkimizda/): Kurtuluş Yazılım, Emre Buyruk tarafından kuruldu. Üretim sektöründe BT altyapısı ve sistem yönetimi tecrübesine dayanan çalışma anlayışımızı tanıyın.
 - [Çalışma Şeklimiz](https://3mr3x.github.io/kurtulus-yazilim/calisma-seklimiz/): Görüşme, kapsam, uygulama, test ve teslim aşamalarını, her aşamada sizden beklenenleri ve proje sonunda teslim edilenleri inceleyin.
-- [Teklif Al](https://3mr3x.github.io/kurtulus-yazilim/teklif-al/): Hizmeti seçin, seçtiğiniz hizmete özel kısa soruları yanıtlayın ve iletişim bilgilerinizi iletin. Web sitesi, yazılım ve BT hizmetleri için teklif alın.
-- [İletişim](https://3mr3x.github.io/kurtulus-yazilim/iletisim/): Kurtuluş Yazılım ile telefon veya e-posta üzerinden görüşün. İscehisar, Afyonkarahisar merkezliyiz ve Türkiye genelinde çalışıyoruz.
+- [Teklif Al](https://3mr3x.github.io/kurtulus-yazilim/teklif-al/): Neye ihtiyacınız olduğunu birkaç cümleyle yazın, size yazılı teklif hazırlayalım. Web sitesi, yazılım ve BT hizmetleri için teklif alın.
+- [İletişim](https://3mr3x.github.io/kurtulus-yazilim/iletisim/): Kurtuluş Yazılım’a e-posta veya teklif formuyla ulaşın. İscehisar, Afyonkarahisar merkezliyiz ve Türkiye genelinde çalışıyoruz.
 
 ## Yazılar
 - [Mermer firması web sitesinde neler olmalı?](https://3mr3x.github.io/kurtulus-yazilim/blog/mermer-firmasi-web-sitesinde-neler-olmali/): Mermer ve doğal taş firmaları için web sitesi kontrol listesi. Taş sayfaları, gerçek plaka fotoğrafları, ölçülü teklif formu ve ihracat bilgilerini inceleyin.
